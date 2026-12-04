@@ -49,7 +49,7 @@ body {
 
 
 /* 2段表示用の設定 */
-..team-name.is-two-lines {
+.team-name.is-two-lines {
   justify-content: flex-start;
 }
 
@@ -70,8 +70,8 @@ body {
   -webkit-line-clamp: 2;
 }
 
-.alpha-name { top: 187px; }
-.beta-name { top: 222px; }
+.alpha-name { top: 29.7px; /* 187 - 157.3 */}
+.beta-name { top: 64.7px; /* 222 - 157.3 */}
 
 .score {
   left: 214px;
@@ -82,8 +82,8 @@ body {
   text-align: center;
 }
 
-.alpha-score { top: 187px; }
-.beta-score { top: 222px; }
+.alpha-score { top: 29.7px; /* 187 - 157.3 */}
+.beta-score { top: 64.7px; /* 222 - 157.3 */}
 
 /* 背景画像内のROUND／GAME見出しの下へ数値のみ表示 */
 .round,
