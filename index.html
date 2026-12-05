@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HaruiLobby オーバーレイ操作</title>
+  <title>Felice Haruiro オーバーレイ操作</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="wrap">
     <section class="panel">
-      <h1>HaruiLobby オーバーレイ操作</h1>
+      <h1>Felice Haruiro オーバーレイ操作</h1>
 
       <div class="auth-box">
         <div class="auth-fields">
@@ -36,7 +36,12 @@
             <input id="alphaName" type="text" maxlength="50" placeholder="自由入力">
           </div>
 
-          <div class="field">
+          <div class="field team-field beta-field">
+            <label for="betaName">β チーム名</label>
+            <input id="betaName" type="text" maxlength="50" placeholder="自由入力">
+          </div>
+
+          <div class="field alpha-field">
             <label>α SET SCORE</label>
             <div class="step">
               <button data-step="alphaScore" data-delta="-1" type="button">−</button>
@@ -45,12 +50,7 @@
             </div>
           </div>
 
-          <div class="field team-field beta-field">
-            <label for="betaName">β チーム名</label>
-            <input id="betaName" type="text" maxlength="50" placeholder="自由入力">
-          </div>
-
-          <div class="field">
+          <div class="field beta-field">
             <label>β SET SCORE</label>
             <div class="step">
               <button data-step="betaScore" data-delta="-1" type="button">−</button>
@@ -87,7 +87,8 @@
     <section class="preview-section">
       <h2>リアルタイムプレビュー</h2>
       <div class="preview-scale">
-        <iframe id="preview" src="overlay.html?preview=1&amp;room=felice-haruiro" title="overlay preview"></iframe>
+        <iframe id="preview" src="overlay.html?preview=1&amp;room=felice-haruiro"
+        title="overlay preview"></iframe>
       </div>
     </section>
 
